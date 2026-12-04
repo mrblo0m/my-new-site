@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO -->
+  <title>Page Title | Brand or Site Name</title>
+  <meta name="description" content="A clear, 150-character summary of what this page or tool does.">
+  <link rel="canonical" href="https://yourdomain.com">
+  
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Page Title | Brand or Site Name">
+  <meta property="og:description" content="A clear summary for social shares.">
+  <meta property="og:url" content="https://yourdomain.com">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+  <!-- CSS: Bootstrap first, custom overrides second -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="/">MySite</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow-1">
+    <section class="py-5 bg-light border-bottom">
+      <div class="container">
+        <h1 class="display-5 fw-bold">Main Page Headline</h1>
+        <p class="lead text-muted">Short value proposition or intro to your tool/site.</p>
+      </div>
+    </section>
+
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h2>Section Heading</h2>
+            <p>Your core content or interactive workspace goes here.</p>
+          </div>
+          <div class="col-md-6">
+            <div class="p-4 border rounded bg-white">
+              <h3 class="h5">Interactive Box</h3>
+              <button id="demoBtn" class="btn btn-primary mt-2">Run Action</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light py-4 mt-auto">
+    <div class="container text-center">
+      <small>&copy; 2026 MySite. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- JS: jQuery -> Bootstrap Bundle -> Custom Script -->
+  <script src="https://jquery.com"></script>
+  <script src="https://jsdelivr.net"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
