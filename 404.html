@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO: Prevent 404 pages from getting indexed -->
+  <title>404 - Page Not Found | MySite</title>
+  <meta name="robots" content="noindex, follow">
+
+  <!-- Bootstrap 5 CSS & Custom CSS -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100 bg-light">
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="/">MySite</a>
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="/">Home</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main 404 Content -->
+  <main class="flex-grow-1 d-flex align-items-center">
+    <div class="container text-center py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-7 col-lg-6">
+          <h1 class="display-1 fw-bold text-primary">404</h1>
+          <h2 class="h4 mb-3">Oops—that page wandered off.</h2>
+          <p class="text-muted mb-4">
+            We couldn't find <code id="brokenPath" class="bg-white px-2 py-1 border rounded text-danger">/unknown</code> on this server. It may have been moved or deleted.
+          </p>
+          <div class="d-flex justify-content-center gap-2">
+            <a href="/" class="btn btn-primary px-4">Back to Home</a>
+            <button id="goBackBtn" class="btn btn-outline-secondary px-4">Go Back</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light py-4 mt-auto">
+    <div class="container text-center">
+      <small>&copy; 2026 MySite. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- jQuery & Bootstrap Bundle -->
+  <script src="https://jquery.com"></script>
+  <script src="https://jsdelivr.net"></script>
+  <script>
+    $(function() {
+      // Display the broken path the user tried to visit
+      $('#brokenPath').text(window.location.pathname);
+
+      // Go back button handler
+      $('#goBackBtn').on('click', function() {
+        window.history.back();
+      });
+    });
+  </script>
+</body>
+</html>
